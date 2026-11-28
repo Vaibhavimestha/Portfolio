@@ -1,69 +1,58 @@
-import Image from "next/image";
-import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <nav>
+        <h2>Vaibhavi mestha.</h2>
+        <div>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </nav>
+
+      <section id="home">
+        <h1>Hi, I'm Vaibhavi mestha 👋</h1>
+        <h2>Computer Science Engineering Student</h2>
+        <p>
+          I am passionate about programming,
+          web development and learning new technologies.
+        </p>
+        <a href="#about">Know More</a>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a Computer Science Engineering student
+          interested in software development.
+          I enjoy learning programming and building
+          creative projects.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>My Skills</h2>
+        <p>Python | C | Java | HTML | CSS | JavaScript</p>
+      </section>
+
+      <section id="projects">
+        <h2>My Projects</h2>
+        <h3>Personal Portfolio Website</h3>
+        <p>A website to showcase my skills and projects.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: github.com/your-username</p>
+      </section>
+
+      <footer>
+        © 2026 Vaibhavi mestha. All Rights Reserved.
+      </footer>
+    </main>
   );
 }
